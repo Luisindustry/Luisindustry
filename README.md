@@ -9,7 +9,7 @@ Illll:''"<tuczzzzXXYYYJCJUYXv/};  ``Illll!   Uptime:    23 years
 lllII"''"?(()((fcJLLOOUn|1[]_~-?l.'^llllll   Host:      UAG
 lllll^`+t[;i]|j|rcLZqZLQuvvf{~_Xj, "!lll!l   Kernel:    Full Stack Developer
 lllll".i1|}xxf)YXJQxvU#wZ/}tfnj1:iI";ll!ll   IDE:       VS Code
-llllI;i:<rXxxvvXvc{rx{xQZJvvxvu1i}Jj"lllll
+llllI;i:<rXxxvvXvc{rx{xQZJvvxvu1i}Jj"lllll   Co-Founder: JL Enterprises 
 llllI<Y++/uczzXUz)(xn(}zp0cvcvr[lzZf"!l!!l   Languages.Programming:  Python, JavaScript, Java
 llllI<L/>tvXJZpwv/xCQn|tLmqZJc/[;(Q[;l!lll   Languages.Computer:     HTML, CSS, JSON
 lllll!n/i/uU0qOUft/uv|11xUCw0Xt[:)till!l!!   Languages.Real:         English, Spanish
